@@ -1,0 +1,46 @@
+{
+  "reference": "2026-12-17",
+  "months": 3,
+  "rules": [
+    {
+      "label": "Client retainer",
+      "kind": "in",
+      "amount": 7500,
+      "frequency": "monthly",
+      "day": 10,
+      "category": "revenue"
+    },
+    {
+      "label": "Rent",
+      "kind": "out",
+      "amount": 2400,
+      "frequency": "monthly",
+      "day": 5,
+      "category": "facilities"
+    },
+    {
+      "label": "Payroll",
+      "kind": "out",
+      "amount": 9800,
+      "frequency": "monthly",
+      "day": 5,
+      "category": "people"
+    },
+    {
+      "label": "Software",
+      "kind": "out",
+      "amount": 320,
+      "frequency": "monthly",
+      "day": 15,
+      "category": "tools"
+    },
+    {
+      "label": "Market stock",
+      "kind": "out",
+      "amount": 450,
+      "frequency": "weekly",
+      "weekday": 1,
+      "category": "suppliers"
+    }
+  ]
+}

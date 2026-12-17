@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="sans-serif">
+<rect width="900" height="420" fill="#18051c"/>
+<text x="40" y="48" font-size="28" fill="#ffffff">ARA 1258 - monthly net from recurring rules (demo)</text>
+<text x="40" y="110" font-size="18" fill="#c7d2e0">2026-12</text><rect x="170" y="90" width="65" height="30" rx="9" fill="#f472b6"/><text x="250" y="110" font-size="17" fill="#ffffff">-900</text>
+<text x="40" y="174" font-size="18" fill="#c7d2e0">2027-01</text><rect x="170" y="154" width="500" height="30" rx="9" fill="#f472b6"/><text x="685" y="174" font-size="17" fill="#ffffff">-6820</text>
+<text x="40" y="238" font-size="18" fill="#c7d2e0">2027-02</text><rect x="170" y="218" width="500" height="30" rx="9" fill="#f472b6"/><text x="685" y="238" font-size="17" fill="#ffffff">-6820</text>
+<text x="40" y="302" font-size="18" fill="#c7d2e0">2027-03</text><rect x="170" y="282" width="467" height="30" rx="9" fill="#f472b6"/><text x="652" y="302" font-size="17" fill="#ffffff">-6370</text>
+</svg>
